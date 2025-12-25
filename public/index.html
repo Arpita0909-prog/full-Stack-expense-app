@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Expense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="main-wrapper">
+
+    <div class= "expense-List" id="expenseList">
+        <h2>Expenses</h2>
+        <!-- yahin expenses add honge -->
+    </div>
+
+    <!-- RIGHT SIDE (existing form) -->
+    <div class="container">
+        <h2>Add Expense</h2>
+
+        <form action="/add-expense" method="POST">
+            <div class="form-group">
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" name="Amount" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <input type="text" id="description" name="Description">
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="Category" required>
+                    <option value="">Select category</option>
+                    <option value="food">food</option>
+                    <option value="transport">transport</option>
+                    <option value="entertainment">entertainment</option>
+                    <option value="shopping">shopping</option>
+                    <option value="bills">bills</option>
+                    <option value="other">other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="Date">
+            </div>
+
+            <button type="submit">Add Expense</button>
+        </form>
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
